@@ -171,6 +171,17 @@ function InventoryDesk() {
     );
   }
 
+  function bulkBooked() {
+    void runBulk(
+      {
+        title: t("confirm.bulkBookedTitle"),
+        message: t("confirm.bulkBooked", { count: selectedCount }),
+        confirmLabel: t("inventory.booked"),
+      },
+      () => setStatusMany({ vehicleIds: selectedIds, status: "booked" }),
+    );
+  }
+
   function bulkSold() {
     void runBulk(
       {
@@ -362,6 +373,9 @@ function InventoryDesk() {
               </AdminButton>
               <AdminButton onClick={bulkDraft} disabled={bulkBusy}>
                 {t("inventory.approved")}
+              </AdminButton>
+              <AdminButton onClick={bulkBooked} disabled={bulkBusy}>
+                {t("inventory.booked")}
               </AdminButton>
               <AdminButton variant="danger" onClick={bulkSold} disabled={bulkBusy}>
                 {t("inventory.sold")}

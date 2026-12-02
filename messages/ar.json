@@ -541,6 +541,8 @@
       "bulkDelete": "حذف {count} مركبات؟ لا يمكن التراجع عن هذا.",
       "bulkDraftTitle": "نقل إلى معتمد",
       "bulkDraft": "نقل {count} مركبات إلى معتمد؟",
+      "bulkBookedTitle": "تعليم كمؤكد الحجز",
+      "bulkBooked": "تعليم {count} مركبات كمؤكد الحجز؟ تبقى على الموقع بهذه الحالة، دون إنشاء حجز عربون.",
       "deleteInquiryTitle": "حذف الاستفسار",
       "deleteInquiry": "حذف استفسار {name}؟ لا يمكن التراجع عن هذا."
     },
@@ -753,6 +755,7 @@
       },
       "actions": "إجراءات",
       "approved": "معتمد",
+      "booked": "مؤكد الحجز",
       "selected": "{count} محددة",
       "selectAll": "تحديد الكل في هذه الصفحة",
       "selectRow": "تحديد {stock}",

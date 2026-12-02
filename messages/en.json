@@ -541,6 +541,8 @@
       "bulkDelete": "Delete {count} vehicles? This cannot be undone.",
       "bulkDraftTitle": "Move to approved",
       "bulkDraft": "Move {count} vehicles to approved?",
+      "bulkBookedTitle": "Mark booked",
+      "bulkBooked": "Mark {count} vehicles booked? They stay on the site as booked. This does not create a deposit booking.",
       "deleteInquiryTitle": "Delete inquiry",
       "deleteInquiry": "Delete the inquiry from {name}? This cannot be undone."
     },
@@ -753,6 +755,7 @@
       },
       "actions": "Actions",
       "approved": "Approved",
+      "booked": "Booked",
       "selected": "{count} selected",
       "selectAll": "Select all on this page",
       "selectRow": "Select {stock}",
